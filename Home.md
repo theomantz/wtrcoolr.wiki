@@ -29,15 +29,19 @@ We will need to:
 #### Bonus Features
    - [ ] Chat functionality (Coming Soon)
 
+
+
 ## WireFrames
+
 User Auth Modal
-![alt text]()
 
-Chrome Extension View
-![alt text]()
+![User Auth Modal](images/session_modal.png)
 
-History View Page
-![alt text](https://github.com/Kyle01/rabbit_hole_rescue/blob/master/images/view_page.png)
+Dashboard
+
+![Dashboard](images/dashboard.png)
+
+
 
 
 ## Technologies & Technical Challenges
@@ -58,33 +62,33 @@ Time synchronization
 User location data
 
 
-##### Backend: MongoDB/Express 
+### Backend: MongoDB/Express 
 
 The user data will be stored as documents. Each user document object will contain the following properties: 
 
-name
-email
-location
-password_digest
-interests
-non-starters
-organizations as array of objectId references
-administrated organizations as array of objectId references
+- name
+- email
+- location
+- password_digest
+- interests
+- non-starters
+- organizations as array of objectId references
+- administrated organizations as array of objectId references
 
 The organization data will be stored as documents. Each organization document object will contain the following properties:
 
-name
-coolr_hours
-administator(s) as array of objectId reference(s)
-members as array of objectId references
-previous day member count
+- name
+- coolr_hours (organization's active hours)
+- administator(s) as array of objectId reference(s)
+- members as array of objectId references
+- previous day member count
 
 
 Technical challenges: 
 
 Maintaining accurate timezone and location data within database
 
-##### Frontend: React/Node.js 
+### Frontend: React/Node.js 
 
 The data will be visualized in a Web application using the React library. Users will have a dashboard showing administrated organizations.
 Users will also be able to see coolr hours of organizations they are a part of. Video chat components.
@@ -96,10 +100,10 @@ Technical challenges:
 
 ## Accomplished over the Weekend
 
-  - All members of the team read the Chrome and MERN tutorials
+  - All members of the team read MERN tutorials
   - Set up database
   - Wrote proposal Readme and planned work for the week
-  - Implement user authorization on database backend - **Kyle** and **Nick** (completed on Sunday)
+  - Implement basic setup of project.
 
 
 ## Group Members & Work Breakdown
@@ -115,8 +119,17 @@ Technical challenges:
 Backend: **Jack** setting up database/server and user auth
 Frontend: **Gino** working on getting UI wireframe setup
 Research: **Theo** looking into Socket.IO video chat function
-Generalist: **Everett** Socket.IO help
+Generalist: **Everett** Socket.IO research.
 
+## Day 2 - April 20, 2021:
+Backend: **Jack** and **Theo** implement backend routes/models for WebRTC connections
+Frontend: **Gino** Work on dashboard / session form / chat window / splash page
+Generalist: **Everett** TBD / helping with frontend
+
+## Day 3 - April 21, 2021:
+All Hands: Feature testing / Final implementations.
+
+## Day 4 - April 
 
 ## Day 4 - Last Minute Styling / Debugging
 
