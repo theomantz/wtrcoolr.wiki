@@ -68,7 +68,6 @@ The user data will be stored as documents. Each user document object will contai
 
 - name
 - email
-- location
 - password_digest
 - interests
 - non-starters
