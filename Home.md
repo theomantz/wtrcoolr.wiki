@@ -42,6 +42,10 @@ Dashboard
 
 ![Dashboard](images/dashboard.png)
 
+Admin Dashboard
+
+![Admin Dashboard](images/admin_dashboard.png)
+
 
 
 
