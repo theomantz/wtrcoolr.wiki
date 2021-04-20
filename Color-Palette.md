@@ -6,4 +6,4 @@
   White: #FFFFFF
 
 # Color Palette:
-![Full Color Palette](wtrcoolr-assets/palette.png.png)
+![Full Color Palette](images/palette.png)
