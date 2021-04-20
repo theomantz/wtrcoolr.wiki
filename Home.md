@@ -19,7 +19,7 @@ We will need to:
    - [ ] Web Application
    - [ ] User authorization: sign up and log in
    - [ ] Users can create and join organizations that they are a part of
-   - [ ] Users with created organizations will be able to moderate user lists
+   - [ ] Users with created organizations will be able to moderate their organizations
    - [ ] Live video chatting for an initial 90 seconds with the option to extend for up to 5 minutes
    - [ ] Both users must decline the call end to extend the call
    - [ ] Pairing and scheduling algorithm 
@@ -28,6 +28,7 @@ We will need to:
 
 #### Bonus Features
    - [ ] Chat functionality (Coming Soon)
+   - [ ] Organization Pages
 
 
 
